@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+bokeh
+pygwalker
+scikit-learn
+mlflow==2.22.0

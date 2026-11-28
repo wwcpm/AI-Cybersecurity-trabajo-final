@@ -1,2 +1,2 @@
-# AI-Cybersecurity-trabajo-final
-Clasificación inteligente de eventos de seguridad mediante el enriquecimiento de datos SIEM y CMDB utilizando Machine Learning y MLflow.
+# Detección de eventos con MLflow
+Abrir proyecto.ipynb en Colab y subir eventos.csv, crear.sql, insertar.sql, consultas.sql y crear_base.py al directorio de sesión. Ejecutar todas las celdas. Configurar PyGWalker según el notebook. Descargar notebook ejecutado, comparacion_modelos.csv y experimentos_mlflow.zip. Publicar Informe_Wiki.md en la Wiki. Datos sintéticos; métricas locales verificadas con scikit-learn, MLflow pendiente de ejecución en Colab.
